@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# runs, datasets, figures
+runs/
+data/
+*.png
+*.pt
+*.safetensors
+.ipynb_checkpoints/
+archive/
+license.txt
